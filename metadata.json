@@ -1,0 +1,6 @@
+{
+  "name": "Helvetia — Swiss Alps Exploration",
+  "description": "A photorealistic 3D open-world exploration game set across sweeping Swiss Alpine meadows, crystal-clear glacial lakes, spruce forests, timber chalets, and snow-capped peaks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
